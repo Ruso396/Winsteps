@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#FFFBEB"/>
+  <rect x="64" y="64" width="672" height="392" rx="26" fill="#FFFFFF" stroke="#FDE68A" stroke-width="2"/>
+  <rect x="112" y="114" width="176" height="176" rx="22" fill="#0B2545"/>
+  <text x="200" y="195" text-anchor="middle" fill="#FBBF24" font-family="Arial, sans-serif" font-size="38" font-weight="bold">A B C</text>
+  <text x="200" y="236" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="bold">Phonics &amp; Speech</text>
+  <rect x="312" y="114" width="176" height="176" rx="22" fill="#0EA5E9"/>
+  <text x="400" y="195" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="36" font-weight="bold">1 2 3</text>
+  <text x="400" y="236" text-anchor="middle" fill="#E0F2FE" font-family="Arial, sans-serif" font-size="15" font-weight="bold">Abacus &amp; Vedic Maths</text>
+  <rect x="512" y="114" width="176" height="176" rx="22" fill="#F59E0B"/>
+  <text x="600" y="195" text-anchor="middle" fill="#0B2545" font-family="Arial, sans-serif" font-size="34" font-weight="bold">★</text>
+  <text x="600" y="236" text-anchor="middle" fill="#0B2545" font-family="Arial, sans-serif" font-size="15" font-weight="bold">Public Speaking</text>
+  <rect x="112" y="320" width="576" height="86" rx="18" fill="#F0F7FF" stroke="#BAE6FD" stroke-width="2"/>
+  <text x="400" y="358" text-anchor="middle" fill="#0B2545" font-family="Arial, sans-serif" font-size="19" font-weight="bold">STUDENT ENRICHMENT &amp; CONFIDENCE BUILDING LAB</text>
+  <text x="400" y="384" text-anchor="middle" fill="#0284C7" font-family="Arial, sans-serif" font-size="14">Communication • Critical Thinking • Leadership</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#F8FAFC"/>
+  <rect x="64" y="64" width="672" height="392" rx="26" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="64" y="64" width="672" height="86" rx="26" fill="#0B2545"/>
+  <text x="400" y="116" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="bold">PERSONALISED CAREER ROADMAP &amp; APTITUDE COUNSELLING</text>
+  <!-- Roadmap Nodes -->
+  <line x1="170" y1="265" x2="630" y2="265" stroke="#BAE6FD" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="170" cy="265" r="34" fill="#0EA5E9"/>
+  <text x="170" y="272" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="bold">01</text>
+  <text x="170" y="325" text-anchor="middle" fill="#0B2545" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Aptitude</text>
+  <circle cx="323" cy="265" r="34" fill="#0B2545"/>
+  <text x="323" y="272" text-anchor="middle" fill="#FBBF24" font-family="Arial, sans-serif" font-size="18" font-weight="bold">02</text>
+  <text x="323" y="325" text-anchor="middle" fill="#0B2545" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Stream Choice</text>
+  <circle cx="477" cy="265" r="34" fill="#F59E0B"/>
+  <text x="477" y="272" text-anchor="middle" fill="#0B2545" font-family="Arial, sans-serif" font-size="18" font-weight="bold">03</text>
+  <text x="477" y="325" text-anchor="middle" fill="#0B2545" font-family="Arial, sans-serif" font-size="14" font-weight="bold">College Fit</text>
+  <circle cx="630" cy="265" r="34" fill="#0284C7"/>
+  <text x="630" y="272" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="bold">04</text>
+  <text x="630" y="325" text-anchor="middle" fill="#0B2545" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Career Goal</text>
+  <rect x="200" y="370" width="400" height="46" rx="23" fill="#FEF3C7"/>
+  <text x="400" y="399" text-anchor="middle" fill="#92400E" font-family="Arial, sans-serif" font-size="15" font-weight="bold">Parent–Student 1-on-1 Advisory Sessions</text>
+</svg>

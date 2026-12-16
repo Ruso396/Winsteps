@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="100%" stop-color="#134074"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg1)"/>
+  <circle cx="710" cy="80" r="140" fill="#0EA5E9" fill-opacity="0.16"/>
+  <circle cx="90" cy="460" r="120" fill="#F59E0B" fill-opacity="0.14"/>
+  <rect x="64" y="64" width="672" height="392" rx="24" fill="#FFFFFF" fill-opacity="0.06" stroke="#38BDF8" stroke-opacity="0.25"/>
+  <!-- Stage & Screen -->
+  <rect x="140" y="106" width="520" height="190" rx="14" fill="#F8FAFC"/>
+  <rect x="164" y="130" width="220" height="18" rx="6" fill="#0B2545"/>
+  <rect x="164" y="160" width="310" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="164" y="180" width="260" height="10" rx="5" fill="#CBD5E1"/>
+  <rect x="164" y="212" width="140" height="36" rx="10" fill="#F59E0B"/>
+  <rect x="320" y="212" width="140" height="36" rx="10" fill="url(#accent1)"/>
+  <circle cx="576" cy="198" r="52" fill="#E0F2FE"/>
+  <path d="M576 164L616 184L576 204L536 184L576 164Z" fill="#0B2545"/>
+  <path d="M554 196V218C554 224 564 230 576 230C588 230 598 224 598 218V196" stroke="#0284C7" stroke-width="5" stroke-linecap="round"/>
+  <!-- Audience silhouettes -->
+  <circle cx="200" cy="356" r="24" fill="#38BDF8"/>
+  <rect x="168" y="388" width="64" height="48" rx="18" fill="#0EA5E9"/>
+  <circle cx="300" cy="356" r="24" fill="#FBBF24"/>
+  <rect x="268" y="388" width="64" height="48" rx="18" fill="#F59E0B"/>
+  <circle cx="400" cy="356" r="24" fill="#E0F2FE"/>
+  <rect x="368" y="388" width="64" height="48" rx="18" fill="#38BDF8"/>
+  <circle cx="500" cy="356" r="24" fill="#FBBF24"/>
+  <rect x="468" y="388" width="64" height="48" rx="18" fill="#0EA5E9"/>
+  <circle cx="600" cy="356" r="24" fill="#38BDF8"/>
+  <rect x="568" y="388" width="64" height="48" rx="18" fill="#F59E0B"/>
+  <text x="400" y="485" text-anchor="middle" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="18" font-weight="bold">SCHOOL CAREER GUIDANCE DRIVE • CLASSES 8–12</text>
+</svg>

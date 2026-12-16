@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#0B2545"/>
+  <rect x="56" y="56" width="688" height="408" rx="26" fill="#13315C" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="110" y="106" width="270" height="270" rx="20" fill="#F8FAFC"/>
+  <rect x="136" y="136" width="218" height="22" rx="6" fill="#0B2545"/>
+  <rect x="136" y="178" width="180" height="12" rx="6" fill="#0EA5E9"/>
+  <rect x="136" y="204" width="196" height="12" rx="6" fill="#94A3B8"/>
+  <rect x="136" y="230" width="150" height="12" rx="6" fill="#CBD5E1"/>
+  <rect x="136" y="272" width="218" height="72" rx="12" fill="#FEF3C7"/>
+  <text x="245" y="314" text-anchor="middle" fill="#B45309" font-family="Arial, sans-serif" font-size="16" font-weight="bold">TEACHING EFFECTIVENESS</text>
+  <rect x="415" y="120" width="275" height="74" rx="16" fill="#0EA5E9" fill-opacity="0.2" stroke="#38BDF8"/>
+  <text x="552" y="164" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="17" font-weight="bold">Faculty Development</text>
+  <rect x="415" y="212" width="275" height="74" rx="16" fill="#F59E0B" fill-opacity="0.2" stroke="#FBBF24"/>
+  <text x="552" y="256" text-anchor="middle" fill="#FDE68A" font-family="Arial, sans-serif" font-size="17" font-weight="bold">Classroom Management</text>
+  <rect x="415" y="304" width="275" height="74" rx="16" fill="#FFFFFF" fill-opacity="0.1" stroke="#94A3B8"/>
+  <text x="552" y="348" text-anchor="middle" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="17" font-weight="bold">Digital Pedagogy Tools</text>
+  <text x="400" y="428" text-anchor="middle" fill="#38BDF8" font-family="Arial, sans-serif" font-size="17" font-weight="bold">INSTITUTIONAL SEMINAR &amp; EDUCATOR TRAINING</text>
+</svg>
